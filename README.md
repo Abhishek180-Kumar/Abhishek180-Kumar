@@ -36,6 +36,10 @@ I am a Full-Stack Developer who builds and ships live web applications with Reac
 - 🤝 Open-source contributor, **GirlScript Summer of Code 2025**
 - 📚 Keep learning through courses and job simulations in cloud (AWS), data and statistics, generative AI and project management (see [Certifications](#-training--certifications))
 - 📫 Reach me at **abhishekku919917@gmail.com**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Building+GoanMart;Open+to+Remote+%7C+Hybrid+%7C+Onsite+Roles" alt="Typing animation" />
+</p>
+
 
 ---
 
@@ -220,4 +224,34 @@ I am a Full-Stack Developer who builds and ships live web applications with Reac
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E75B6,100:00C853&height=100&section=footer" alt="footer" />
+</p>
+
+
+---
+
+## 🔥 Contribution Streak & Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Abhishek180-Kumar&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhishek180-Kumar&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+</p>
+
+---
+
+## 💼 Experience & Availability
+
+- 🎓 **BE CSE, Chandigarh University (2027)**
+- 🧑‍💻 **Briztech Trainee — June to August 2025**
+- 🚀 **Available for immediate joining**
+- 🌍 **Open to remote, hybrid and onsite roles**
+- 📍 Mohali, India
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhishek-kumar11841/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio-virid-gamma-qu8kd3fzds.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:abhishekku919917@gmail.com"><img src="https://img.shields.io/badge/Email-abhishekku919917%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://goanmart.in"><img src="https://img.shields.io/badge/GoanMart-goanmart.in-2E7D32?style=for-the-badge" alt="GoanMart" /></a>
 </p>

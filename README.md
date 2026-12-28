@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DSA_Problems-300%2B-0E75B6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Competitions-25%2B-8E44AD?style=flat-square" />
-  <img src="https://img.shields.io/badge/Trailhead-70%2B_badges-00A1E0?style=flat-square&logo=salesforce&logoColor=white" />
+  <img src="https://img.shields.io/badge/DSA_Problems-200%2B_CodeChef-0E75B6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hackathons-8E44AD?style=flat-square" />
+  <img src="https://img.shields.io/badge/Salesforce_Trailhead-00A1E0?style=flat-square&logo=salesforce&logoColor=white" />
   <img src="https://img.shields.io/badge/GoanMart_Tests-126_(21_suites)-C21325?style=flat-square&logo=jest&logoColor=white" />
   <img src="https://img.shields.io/badge/Graduating-2027-2E7D32?style=flat-square" />
 </p>
@@ -31,7 +31,7 @@ I am a Full-Stack Developer who builds and ships live web applications with Reac
 
 - 🚀 Open to **Full-Stack / Software Engineering internship and entry-level roles** (graduating 2027)
 - 🛒 Built and maintaining **[GoanMart](https://goanmart.in)**, a live multi-role marketplace with seven roles, Razorpay payments (test mode), rider dispatch and a 126-test CI pipeline
-- 🧠 Solved **300+ DSA problems** (150+ on [LeetCode](https://leetcode.com/u/IAVSbWLcIh/), 150+ on [CodeChef](https://www.codechef.com/users/abhi_ku_03))
+- 🧠 Solved **200+ DSA problems** (on [CodeChef](https://www.codechef.com/users/abhi_ku_03))
 - 🏆 Participated in **25+ competitions** on [Unstop](https://unstop.com/u/abhiskum88867), including L'Oréal Brandstorm, TVS Credit EPIC 7.0, SBI Life IdeathonX 2.0 and Hack Synthesis 2.0
 - 🤝 Open-source contributor, **GirlScript Summer of Code 2025**
 - 📚 Keep learning through courses and job simulations in cloud (AWS), data and statistics, generative AI and project management (see [Certifications](#-training--certifications))
@@ -193,7 +193,7 @@ I am a Full-Stack Developer who builds and ships live web applications with Reac
 - **Debugging live issues:** fixed a CSP block (headers in `vercel.json`), a socket room ID mismatch, a silent location fallback and duplicate socket handlers
 - **Cloud and architecture basics:** AWS solutions architecture coursework and a Forage job simulation on designing a scalable hosting architecture
 - **Data and ML foundations:** statistics, probability and R coursework, plus a CNN trained from scratch (EcoTrack)
-- **Data structures and algorithms:** arrays, trees, graphs, dynamic programming (300+ problems)
+- **Data structures and algorithms:** arrays, trees, graphs, dynamic programming (200+ problems)
 
 ---
 
@@ -210,7 +210,7 @@ I am a Full-Stack Developer who builds and ships live web applications with Reac
 ## 🏆 Achievements
 
 - 🏅 Participated in **25+ competitions** on [Unstop](https://unstop.com/u/abhiskum88867)
-- 🧠 **300+ coding problems** solved across LeetCode (150+) and CodeChef (150+)
+- 🧠 **200+ coding problems** solved across LeetCode (150+) and CodeChef (150+)
 - 📝 Cleared **Naukri Campus Young Turks** Rounds 1 & 2 and the **TATA Crucible Campus Quiz 2025**
 - 🤝 Open-source contributions to **GirlScript Summer of Code 2025**
 - ☁️ **Salesforce Trailhead**: 70+ badges, 25,000+ points
